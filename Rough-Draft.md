@@ -8,6 +8,7 @@
 * UFCNN Model
 * Stacked LSTM Model
 * Classification vs. Prediction
+* Single-Dimension vs. Multi-Dimension vs. Multi-Item
 ## Analysis
 ## Conclusion
 ## Future Work
